@@ -451,6 +451,22 @@ body {
 .form-group textarea {
   resize: vertical;
 }
+/* IMAGES */
+img.hero-avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--pink-accent);
+  flex-shrink: 0;
+}
+
+img.about-photo {
+  object-fit: cover;
+  width: 100%;
+  border-radius: 16px;
+  aspect-ratio: 1;
+}
 /* FOOTER */
 footer {
   background: var(--pink-darkest);

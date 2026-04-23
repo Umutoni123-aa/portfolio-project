@@ -193,6 +193,77 @@ body {
   color: var(--gray-text);
   line-height: 1.6;
 }
+/* ABOUT PAGE */
+.page-header {
+  padding: 40px 48px 24px;
+}
+
+.page-header h1 {
+  font-family: var(--font-heading);
+  font-size: 32px;
+  color: var(--pink-darkest);
+  margin-bottom: 6px;
+}
+
+.mint-header {
+  background: var(--mint-light);
+}
+
+.about-section {
+  background: var(--white);
+  padding: 48px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.about-photo {
+  width: 100%;
+  aspect-ratio: 1;
+  background: var(--pink-mid);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 52px;
+  color: var(--pink-dark);
+  font-family: var(--font-heading);
+  font-weight: 500;
+}
+
+.about-text p {
+  font-size: 14px;
+  color: var(--gray-text);
+  line-height: 1.8;
+  margin-bottom: 14px;
+}
+
+.skills-row {
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-pill {
+  background: var(--pink-light);
+  color: var(--pink-dark);
+  border: 1px solid var(--pink-mid);
+  border-radius: 20px;
+  padding: 4px 14px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.mint-pill {
+  background: var(--mint-light);
+  color: var(--mint-darkest);
+  border-color: var(--mint-mid);
+}
 
 /* FOOTER */
 footer {

@@ -265,6 +265,63 @@ body {
   border-color: var(--mint-mid);
 }
 
+/* PROJECTS PAGE */
+.projects-section {
+  background: var(--white);
+  padding: 48px;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.proj-card {
+  background: var(--pink-light);
+  border: 1px solid var(--pink-mid);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.proj-card-img {
+  height: 80px;
+  border-radius: 8px;
+  margin-bottom: 14px;
+}
+
+.mint-img { background: var(--mint-mid); }
+.pink-img { background: var(--pink-mid); }
+.purple-img { background: #AFA9EC; }
+
+.proj-card h3 {
+  font-family: var(--font-heading);
+  font-size: 16px;
+  color: var(--pink-darkest);
+  margin-bottom: 8px;
+}
+
+.proj-card p {
+  font-size: 13px;
+  color: var(--gray-text);
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.tech-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tech-pill {
+  font-size: 11px;
+  background: var(--white);
+  color: var(--pink-dark);
+  border: 1px solid var(--pink-accent);
+  border-radius: 20px;
+  padding: 3px 10px;
+}
 /* FOOTER */
 footer {
   background: var(--pink-darkest);

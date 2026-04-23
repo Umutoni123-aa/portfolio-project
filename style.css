@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=DM+Sans:wght@400;500&display=swap');
+
+/* Global Variables */
+:root {
+  --pink-light: #FBEAF0;
+  --pink-mid: #F4C0D1;
+  --pink-accent: #ED93B1;
+  --pink-strong: #D4537E;
+  --pink-dark: #72243E;
+  --pink-darkest: #4B1528;
+  --mint-light: #E1F5EE;
+  --mint-mid: #9FE1CB;
+  --mint-dark: #0F6E56;
+  --mint-darkest: #085041;
+  --white: #ffffff;
+  --gray-text: #5F5E5A;
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'DM Sans', sans-serif;
+}
+
+/* Reset*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--pink-light);
+  color: var(--pink-darkest);
+  line-height: 1.7;
+}
+
+/* Navigation Bar*/
+.navbar {
+  background: var(--white);
+  border-bottom: 1px solid var(--pink-mid);
+  padding: 14px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-logo {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--pink-dark);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-size: 14px;
+  color: var(--gray-text);
+  font-family: var(--font-body);
+}
+
+.nav-links a.active {
+  color: var(--pink-strong);
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: var(--pink-strong);
+}
+
+/* BUTTONS */
+.btn-primary {
+  background: var(--pink-strong);
+  color: var(--white);
+  border: none;
+  padding: 11px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: var(--font-body);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--pink-dark);
+  border: 1px solid var(--pink-accent);
+  padding: 11px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: var(--font-body);
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+/* FOOTER */
+footer {
+  background: var(--pink-darkest);
+  padding: 20px 48px;
+  text-align: center;
+}
+
+footer p {
+  color: var(--pink-mid);
+  font-size: 12px;
+}

@@ -366,6 +366,91 @@ body {
   font-size: 13px;
   color: var(--gray-text);
 }
+/* CONTACT PAGE*/
+.contact-section {
+  background: var(--white);
+  padding: 48px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.contact-info h2 {
+  font-family: var(--font-heading);
+  font-size: 24px;
+  color: var(--pink-darkest);
+  margin-bottom: 12px;
+}
+
+.contact-info p {
+  font-size: 14px;
+  color: var(--gray-text);
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.contact-label {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--mint-dark);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.contact-item span:last-child {
+  font-size: 14px;
+  color: var(--pink-darkest);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--pink-darkest);
+}
+
+.form-group input,
+.form-group textarea {
+  border: 1px solid var(--pink-mid);
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 13px;
+  font-family: var(--font-body);
+  color: var(--pink-darkest);
+  background: var(--pink-light);
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--pink-accent);
+}
+
+.form-group textarea {
+  resize: vertical;
+}
 /* FOOTER */
 footer {
   background: var(--pink-darkest);

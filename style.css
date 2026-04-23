@@ -96,6 +96,104 @@ body {
   margin-left: 10px;
 }
 
+/* designing home page */
+.hero {
+  padding: 60px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.hero-tag {
+  font-size: 12px;
+  color: var(--mint-dark);
+  background: var(--mint-light);
+  padding: 4px 12px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+.hero h1 {
+  font-family: var(--font-heading);
+  font-size: 40px;
+  font-weight: 500;
+  color: var(--pink-darkest);
+  line-height: 1.3;
+  margin-bottom: 16px;
+}
+
+.hero-sub {
+  font-size: 15px;
+  color: var(--pink-dark);
+  max-width: 420px;
+  margin-bottom: 28px;
+  line-height: 1.7;
+}
+
+.hero-avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: var(--pink-mid);
+  border: 3px solid var(--pink-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  color: var(--pink-dark);
+  font-family: var(--font-heading);
+  font-weight: 500;
+  flex-shrink: 0;
+}
+
+.what-i-do {
+  background: var(--white);
+  padding: 48px;
+}
+
+.what-i-do h2 {
+  font-family: var(--font-heading);
+  font-size: 28px;
+  color: var(--pink-darkest);
+  margin-bottom: 6px;
+}
+
+.section-sub {
+  font-size: 13px;
+  color: var(--mint-dark);
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.card {
+  background: var(--pink-light);
+  border: 1px solid var(--pink-mid);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.card h3 {
+  font-family: var(--font-heading);
+  font-size: 16px;
+  color: var(--pink-darkest);
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 13px;
+  color: var(--gray-text);
+  line-height: 1.6;
+}
+
 /* FOOTER */
 footer {
   background: var(--pink-darkest);
